@@ -1,0 +1,213 @@
+.pdp-page {
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+.pdp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  background-color: var(--color-bg-white);
+  border-radius: var(--border-radius-md);
+  padding: 30px;
+  box-shadow: var(--box-shadow-sm);
+}
+
+.pdp-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.main-image-container {
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: var(--color-bg-light);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pdp-badge {
+  top: 15px;
+  left: 15px;
+  font-size: 13px;
+  padding: 6px 12px;
+}
+
+.thumbnail-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--border-radius-sm);
+  border: 2px solid transparent;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: var(--color-bg-light);
+}
+
+.thumbnail.active {
+  border-color: var(--color-primary);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pdp-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.pdp-title {
+  font-size: 28px;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.pdp-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pdp-rating-text {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pdp-reviews-text {
+  color: var(--color-text-light);
+  font-size: 14px;
+}
+
+.pdp-price-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 5px;
+}
+
+.pdp-current-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+.pdp-original-price {
+  font-size: 20px;
+  color: var(--color-text-light);
+  text-decoration: line-through;
+}
+
+.pdp-discount {
+  background-color: #d1f0d1;
+  color: #0b6b25;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.taxes-text {
+  font-size: 13px;
+  color: var(--color-text-light);
+  margin-bottom: 30px;
+}
+
+.pdp-action-area {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  height: 50px;
+  overflow: hidden;
+}
+
+.qty-btn {
+  width: 40px;
+  height: 100%;
+  font-size: 20px;
+  background-color: var(--color-bg-light);
+  transition: background-color 0.2s;
+}
+
+.qty-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.qty-value {
+  width: 40px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.add-to-cart-large {
+  flex-grow: 1;
+  font-size: 18px;
+  height: 50px;
+}
+
+.pdp-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 25px;
+  background-color: var(--color-bg-light);
+  border-radius: var(--border-radius-md);
+  margin-bottom: 30px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--color-text-dark);
+  font-weight: 500;
+}
+
+.benefit-icon {
+  color: var(--color-primary);
+}
+
+.pdp-description-section h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.pdp-description {
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .pdp-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

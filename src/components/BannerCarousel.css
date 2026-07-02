@@ -1,0 +1,37 @@
+.banner-carousel-container {
+  padding: 0 10px;
+  margin: 25px 0;
+}
+
+.banner-carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 15px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  padding-bottom: 5px;
+}
+
+.banner-carousel-track::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.banner-carousel-slide {
+  flex: 0 0 85%; /* Show 85% of a banner so next one peeks */
+  scroll-snap-align: center;
+}
+
+.banner-carousel-img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 16 / 7;
+}
+
+@media (min-width: 768px) {
+  .banner-carousel-slide {
+    flex: 0 0 45%;
+  }
+}
